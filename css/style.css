@@ -108,7 +108,7 @@ img{
 }
 /*MENU*/
 .cover-menu{
-    background-image:url(../images/cover-menu-s.webp);
+    background-image:url(..images/.cover-menu-l.webp);
 }
 .grid{
     display: grid;
@@ -268,7 +268,7 @@ img{
     }
     /*menu*/
     .cover-menu{
-        background-image: url(../images/cover-home-l.webp);
+        background-image: url(../images/cover-menu-l.webp);
     }
     .grid{
         gap: 3rem 2rem;
